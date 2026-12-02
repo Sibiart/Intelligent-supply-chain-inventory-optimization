@@ -1,0 +1,17 @@
+feature,mean_abs_shap,importance_percentage,model_name
+rolling_mean_7,2.9169734,32.25796,Evaluated XGBoost
+lag_1,2.0854378,23.06225,Evaluated XGBoost
+day_of_week,1.2617881,13.953749,Evaluated XGBoost
+rolling_mean_28,0.45726183,5.056726,Evaluated XGBoost
+lag_28,0.36329454,4.0175686,Evaluated XGBoost
+day_of_month,0.32402933,3.5833464,Evaluated XGBoost
+lag_14,0.29181477,3.227095,Evaluated XGBoost
+rolling_mean_14,0.2673913,2.9570026,Evaluated XGBoost
+lag_7,0.23284204,2.5749326,Evaluated XGBoost
+sell_price,0.20373823,2.2530818,Evaluated XGBoost
+is_weekend,0.17371856,1.9211031,Evaluated XGBoost
+is_event,0.15937486,1.7624803,Evaluated XGBoost
+year,0.1122066,1.2408602,Evaluated XGBoost
+week_of_year,0.09835438,1.0876725,Evaluated XGBoost
+snap_CA,0.074044205,0.81883335,Evaluated XGBoost
+month,0.020376174,0.2253342,Evaluated XGBoost
